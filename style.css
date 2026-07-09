@@ -1,0 +1,344 @@
+* {
+    margin: 0px;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    font-family: Poppins, sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color:black;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    background-color: transparent;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    background-color: transparent;
+}
+
+.nav-links li a {
+    background:none;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.7);
+}
+
+.nav-links li a:hover {
+    text-decoration: underline #FFD700 4px;
+}
+
+
+.navbar .logo {
+    background-color: transparent;
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFD700;
+}
+
+.home {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    width: 100%;
+}
+
+.home .text {
+    flex: 1;
+    margin-right: 50px;
+    text-align: center;
+}
+
+.home h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.home p {
+    font-size: 24px;
+    color: #FFD700;
+}
+
+.home img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.about_me {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 50px;
+}
+
+.about_me .text{
+    flex: 1;
+    margin-left: 50px;
+    text-align: center;
+    font-size: xx-large;
+}
+
+.about_me h2 {
+    font-size:70px;
+    margin-bottom: 20px;
+}
+
+.about_me img {
+    width: 100%;
+    max-width: 500px;          
+    height: auto;
+    border-radius: 50%;
+    flex-shrink: 0;  
+}
+
+.skills {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-list {
+display: flex;    
+flex-wrap: wrap;
+gap: 20px;
+justify-content: center;
+}
+
+.projects {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.contact {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 200px;
+}
+
+.contact img{
+    width: 100%;
+    max-width: 300px;          
+    height: auto;
+    border-radius: 50%;
+    flex-shrink: 0;
+    padding-bottom: 20px;
+}
+
+.contact h2 {
+    font-size: 36px;
+}
+
+.contact .contact-info {
+    display: flex;
+    flex-direction: row;
+    gap: 300px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-top: 150px;
+}
+
+.contact .contact-item {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.contact .contact-info img {
+    width: 100%;
+    max-width: 50px;
+    height: auto;
+    margin-top: 15px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+/* Tablets / small laptops (<=1024px) */
+@media (max-width: 1024px) {
+    .contact .contact-info {
+        gap: 100px;
+    }
+
+    .home img,
+    .about_me img {
+        max-width: 300px;
+    }
+}
+
+/* Tablets / large phones (<=768px) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home{
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column-reverse;
+        padding: 25% 0px 25%;
+    }
+
+    .home img{
+        margin-bottom: 20px;
+    }
+    .about_me {
+        flex-direction: column;
+        padding: 25% 5%;
+    }
+
+    .home .text {
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .about_me .text {
+        font-size: x-large;
+        margin-left: 0;
+        margin-top: 30px;
+    }
+
+    .about_me h2{
+        font-size: 2px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .home p {
+        font-size: 18px;
+    }
+
+    .about_me h2,
+    .skills h2,
+    .projects h2 {
+        font-size: 28px;
+    }
+
+    .skill-list,
+    .project-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact {
+        padding-top: 120px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .contact .contact-info {
+        flex-direction: column;
+        gap: 25px;
+        margin-top: 60px;
+    }
+
+    .contact h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+}
+
+/* Phones (<=480px) */
+@media (max-width: 480px) {
+    .navbar {
+        padding: 30px;
+    }
+
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .nav-links li a {
+        font-size: 17px;
+    }
+
+    .home{
+        padding: 50% 0px 50%;
+    }
+    .home img{
+        max-width: 250px;
+    }
+
+    .home h1,
+    .home p {
+        margin: 0;
+    }
+
+    .about_me img {
+        max-width: 220px;
+    }
+
+    .home h1 {
+        font-size: 23px;
+    }
+
+    .home p {
+        font-size: 16px;
+    }
+
+    .contact img {
+        max-width: 200px;
+    }
+
+    .contact .contact-info img {
+        max-width: 35px;
+    }
+
+    .contact .contact-info {
+        gap: 0px;
+    }
+
+    .contact .contact-item p {
+        font-size: 14px;
+    }
+}
